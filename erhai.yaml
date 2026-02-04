@@ -1,0 +1,21 @@
+identifier: erhai
+name: c3开发板
+type: mcu
+arch: riscv
+toolchain:
+  - zephyr
+supported:
+  - adc
+  - gpio
+  - i2c
+  - i2s
+  - watchdog
+  - uart
+  - dma
+  - pwm
+  - spi
+  - counter
+  - entropy
+  - crypto
+  - retained_mem
+vendor: zw

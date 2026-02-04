@@ -1,0 +1,6 @@
+board:
+  name: erhai
+  full_name: c3开发板
+  vendor: zw
+  socs:
+  - name: esp32c3
